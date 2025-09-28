@@ -1,5 +1,6 @@
 
-    const videosData = [
+const videosData = [
+    
     {
         id: "sumas-basicas",
         title: "Aprender a sumar para niños chicos",
@@ -7,6 +8,7 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "1:51",
+        views: "1.2K",
         embedUrl: "https://www.youtube.com/embed/TAiCuAm7o_8?si=MuBuI7dV6Uok1zoO",
         gradient: "from-blue-500 to-cyan-600"
     },
@@ -17,6 +19,7 @@
         category: "Español",
         categoryColor: "green",
         duration: "2:57",
+        views: "950",
         embedUrl:"https://www.youtube.com/embed/K_Sc1hVIMYA?si=2bL6KZ9k8hJ1thjS",
         gradient: "from-indigo-500 to-blue-600"
     },
@@ -27,6 +30,7 @@
         category: "Español",
         categoryColor: "green",
         duration: "3:07",
+        views: "1.8K",
         embedUrl:"https://www.youtube.com/embed/gp-Iws3t588?si=WaeQYrAe4oIKk7Kh",
         gradient: "from-blue-600 to-purple-600"
     },
@@ -37,6 +41,7 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "0:11",
+        views: "1.1K",
         embedUrl:"https://youtube.com/embed/ZF_9efDVycQ?si=ldg4SZcriyJP8_Uz",
         gradient: "from-cyan-500 to-blue-500"
     },
@@ -47,6 +52,7 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "9:36",
+        views: "890",
         embedUrl: "https://www.youtube.com/embed/mQ4wKV9_pZs?si=JhEXMC6bFQQC-r5A",
         gradient: "from-blue-500 to-indigo-600"
     },
@@ -57,6 +63,7 @@
         category: "español",
         categoryColor: "green",
         duration: "0:46",
+        views: "890",
         embedUrl: "https://youtube.com/embed/IELFNmk3Wyc?si=c05wjlANI4yL2Uk0",
         gradient: "from-green-500 to-emerald-600"
     },
@@ -67,6 +74,7 @@
         category: "español",
         categoryColor: "green",
         duration: "25:30",
+        views: "3.2K",
         embedUrl:"https://www.youtube.com/embed/LfA1x8_9Wok?si=lhF78hfTqmdY1lkT",
         gradient: "from-yellow-500 to-orange-600"
     },
@@ -77,6 +85,7 @@
         category: "español",
         categoryColor: "green",
         duration: "35:20",
+        views: "2.5K",
         embedUrl: "https://www.youtube.com/embed/JWnvIuTgzHc?si=3RnJOA66a_l5vdNF",
         gradient: "from-cyan-500 to-blue-600"
     },
@@ -87,6 +96,7 @@
         category: "español",
         categoryColor: "green",
         duration: "30:45",
+        views: "1.7K",
         embedUrl: "https://youtube.com/embed/mAIy3tb5MU0?si=Dq2FvEDBxrsQUuuz",
         gradient: "from-green-400 to-blue-500"
     },
@@ -97,9 +107,11 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "18:20",
+        views: "2.1K",
         embedUrl: "https://youtube.com/embed/AtbQnHOPuyc?si=xgNXdu_aoXsvHA7b",
         gradient: "from-emerald-500 to-teal-600"
     },
+
     {
         id: "resta-facil",
         title: "Como hacer una resta super fácil",
@@ -107,6 +119,7 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "22:15",
+        views: "2.1K",
         embedUrl: "https://www.youtube.com/embed/L6NOkLq6kHk?si=UdtAGVNxgjyDi9op",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -117,6 +130,7 @@
         category: "ciencias",
         categoryColor: "purple",
         duration: "45:30",
+        views: "3.1K",
         embedUrl:"https://youtube.com/embed/UkbnuYih6No?si=xWU7HYs3hYzf8ZqX",
         gradient: "from-red-500 to-pink-600"
     },
@@ -127,6 +141,7 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "38:20",
+        views: "2.8K",
         embedUrl: "https://youtube.com/embed/eP6quGa1iP8?si=W6u6w9u7EY4tNpvR",
         gradient: "from-purple-600 to-indigo-600"
     },
@@ -137,9 +152,11 @@
         category: "filosofia",
         categoryColor: "red",
         duration: "27:45",
+        views: "1.9K",
         embedUrl:"https://youtube.com/embed/gUok1Jpkqnc?si=P8YtAE3NKVNNv3he",
         gradient: "from-gray-600 to-purple-600"
     },
+
     {
         id: "preguntas-primaria",
         title: "40 preguntas de primaria",
@@ -147,6 +164,7 @@
         category: "ciencias",
         categoryColor: "purple",
         duration: "18:20",
+        views: "1.5K",
         embedUrl: "https://youtube.com/embed/PKKvzqgLK0s?si=kkR4darFSJ85l53w",
         gradient: "from-red-500 to-orange-600"
     },
@@ -157,6 +175,7 @@
         category: "administracion",
         categoryColor: "orange",
         duration: "24:10",
+        views: "1.2K",
         embedUrl: "https://youtube.com/embed/v1ncCsUYw3Q?si=-uspBU0lOL1bJLVO",
         gradient: "from-blue-500 to-purple-600"
     },
@@ -167,6 +186,7 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "20:30",
+        views: "980",
         embedUrl: "https://youtube.com/embed/EmkmjM8co4s?si=whQg0audaPiQZDMb",
         gradient: "from-yellow-500 to-red-600"
     },
@@ -177,6 +197,7 @@
         category: "español",
         categoryColor: "green",
         duration: "22:15",
+        views: "850",
         embedUrl: "https://youtube.com/embed/qC0sPx7G0w0?si=KgAeQycw92XA80Kj",
         gradient: "from-green-500 to-red-600"
     },
@@ -187,6 +208,7 @@
         category: "filosofia",
         categoryColor: "red",
         duration: "35:45",
+        views: "4.2K",
         embedUrl: "https://www.youtube.com/embed/WfYQs_5EzTY?si=s9bKfWFlpQ4MigWh",
         gradient: "from-yellow-500 to-orange-600"
     },
@@ -197,6 +219,7 @@
         category: "filosofia",
         categoryColor: "red",
         duration: "40:20",
+        views: "5.1K",
         embedUrl: "https://youtube.com/embed/un6rCguaMuI?si=3CtszIPaVJjMF4nK",
         gradient: "from-blue-500 to-green-600"
     },
@@ -207,6 +230,7 @@
         category: "salud",
         categoryColor: "yellow",
         duration: "28:30",
+        views: "3.8K",
         embedUrl: "https://www.youtube.com/embed/lXoLoeSwivI?si=dNXUTK3DOL3oL_Dg",
         gradient: "from-orange-500 to-red-600"
     },
@@ -217,6 +241,7 @@
         category: "salud",
         categoryColor: "yellow",
         duration: "45:15",
+        views: "3.5K",
         embedUrl: "https://www.youtube.com/embed/zabVr2bGrik?si=uIz0c7NgwvkFYvsd",
         gradient: "from-cyan-500 to-blue-600"
     },
@@ -227,6 +252,7 @@
         category: "salud",
         categoryColor: "yellow",
         duration: "33:40",
+        views: "2.9K",
         embedUrl: "https://www.youtube.com/embed/nsSg4Eq3LEo?si=UapF0t-cslnmYDJt",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -237,6 +263,7 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/tAKWn32N3dU?si=RpQ5lYKkfKN_zhJR ",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -247,6 +274,7 @@
         category: "matematicas",
         categoryColor: "blue",
         duration: "33:40",
+        views: "2.9K",
         embedUrl: "https://www.youtube.com/embed/mqEzfk4EkkQ?si=aurVzWezXTbR6aMT",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -257,6 +285,7 @@
         category: "salud",
         categoryColor: "yellow",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/MAjm9Sfc9Mg?si=R-skZB4Pk2nvJf6C",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -267,6 +296,7 @@
         category: "filosofia",
         categoryColor: "red",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/Q1EH9IjwFUs?si=NMyLYwW-CkkLMMne",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -277,6 +307,7 @@
         category: "ciencias",
         categoryColor: "purple",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/ZykXgSqet6A?si=9UtaVpVbW0IuBUb9",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -287,6 +318,7 @@
         category: "filosofia",
         categoryColor: "red",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/R6KYoGpob7w?si=8luOuiAz-jAl9OVB",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -297,6 +329,7 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/86cR3kypAv8?si=kDjBDAoN7C1DakUv",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -307,6 +340,7 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/Kam8MfsjT4c?si=ZNc5vt-CChdu-UL-",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -317,6 +351,7 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/oO53ib3b1PM?si=6bjSwdRs04to4Qno",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -327,6 +362,7 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/fX_G_PHzpvM?si=bqGzRVLjULjFgeHH",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -337,6 +373,7 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/tTvfzqu422w?si=jpBArKjdGX6KrxmG",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -347,6 +384,7 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/Tku8BPmM8kQ?si=DD0EWdvQp-WS8vNa",
         gradient: "from-purple-500 to-pink-600"
     },
@@ -357,9 +395,10 @@
         category: "educacion",
         categoryColor: "pink",
         duration: "33:40",
+        views: "2.9K",
         embedUrl:"https://www.youtube.com/embed/mKearFP7fGY?si=eVX1ZQ19pqvf58Vu",
         gradient: "from-purple-500 to-pink-600"
-    }
+    },
 ];
 
 let navigationHistory = ['home'];
@@ -412,53 +451,14 @@ function goBack() {
     }
 }
 
-// Sistema de reacciones con persistencia localStorage
-let videoReactions = {};
-let userReactions = {};
-let bookmarkedVideos = [];
-
-// Cargar datos desde localStorage
-function loadReactionsFromStorage() {
-    try {
-        const savedReactions = localStorage.getItem('videoReactions');
-        const savedUserReactions = localStorage.getItem('userReactions');
-        const savedBookmarks = localStorage.getItem('bookmarkedVideos');
-        
-        if (savedReactions) {
-            videoReactions = JSON.parse(savedReactions);
-        }
-        if (savedUserReactions) {
-            userReactions = JSON.parse(savedUserReactions);
-        }
-        if (savedBookmarks) {
-            bookmarkedVideos = JSON.parse(savedBookmarks);
-        }
-    } catch (error) {
-        console.error('Error cargando reacciones del localStorage:', error);
-    }
-}
-
-// Guardar datos en localStorage
-function saveReactionsToStorage() {
-    try {
-        localStorage.setItem('videoReactions', JSON.stringify(videoReactions));
-        localStorage.setItem('userReactions', JSON.stringify(userReactions));
-        localStorage.setItem('bookmarkedVideos', JSON.stringify(bookmarkedVideos));
-    } catch (error) {
-        console.error('Error guardando reacciones en localStorage:', error);
-    }
-}
-
-// Función para generar el HTML de un video (SIN contador de vistas)
+// Función para generar el HTML de un video
 function generateVideoCard(video) {
     const categoryColors = {
         blue: { bg: 'bg-blue-500', text: 'text-blue-300', border: 'border-blue-500' },
         green: { bg: 'bg-green-500', text: 'text-green-300', border: 'border-green-500' },
         purple: { bg: 'bg-purple-500', text: 'text-purple-300', border: 'border-purple-500' },
         red: { bg: 'bg-red-500', text: 'text-red-300', border: 'border-red-500' },
-        yellow: { bg: 'bg-yellow-500', text: 'text-yellow-300', border: 'border-yellow-500' },
-        pink: { bg: 'bg-pink-500', text: 'text-pink-300', border: 'border-pink-500' },
-        orange: { bg: 'bg-orange-500', text: 'text-orange-300', border: 'border-orange-500' }
+        yellow: { bg: 'bg-yellow-500', text: 'text-yellow-300', border: 'border-yellow-500' }
     };
 
     const colors = categoryColors[video.categoryColor] || categoryColors.blue;
@@ -487,10 +487,13 @@ function generateVideoCard(video) {
             <div class="p-6">
                 <h3 class="text-xl font-bold text-white mb-3">${video.title}</h3>
                 <p class="text-gray-400 mb-4 text-sm leading-relaxed">${video.description}</p>
-                <div class="flex items-center justify-center mb-4">
+                <div class="flex items-center justify-between mb-4">
                     <span class="${colors.bg} bg-opacity-20 ${colors.text} px-3 py-1 rounded-full text-xs font-medium border ${colors.border} border-opacity-30">
                         ${video.category.charAt(0).toUpperCase() + video.category.slice(1)}
                     </span>
+                    <div class="flex items-center text-gray-400 text-sm">
+                        <span class="view-count">👁️ ${video.views}</span>
+                    </div>
                 </div>
                 <!-- Reactions -->
                 <div class="flex items-center justify-between pt-4 border-t border-gray-700">
@@ -531,11 +534,6 @@ function renderVideos() {
     
     videosGrid.innerHTML = videosData.map(video => generateVideoCard(video)).join('');
     updateVideoCount(videosData.length);
-    
-    // Cargar datos guardados después de renderizar
-    setTimeout(() => {
-        loadSavedDataForVideos(videosData.map(v => v.id));
-    }, 100);
 }
 
 function updateVideoCount(count) {
@@ -587,6 +585,12 @@ function searchVideos(query) {
 }
 
 function playVideo(title, description) {
+    const videoId = title.toLowerCase().replace(/\s+/g, '-').replace(/[áéíóú]/g, match => {
+        const accents = { 'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u' };
+        return accents[match];
+    });
+    incrementViewCount(videoId);
+    
     document.getElementById('modal-title').textContent = title;
     document.getElementById('modal-description').textContent = description;
     document.getElementById('video-modal').classList.remove('hidden');
@@ -598,9 +602,69 @@ function closeVideoModal() {
     document.body.style.overflow = 'auto';
 }
 
-// Sistema de reacciones con persistencia
+document.addEventListener('DOMContentLoaded', function() {
+    const videoModal = document.getElementById('video-modal');
+    if (videoModal) {
+        videoModal.addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeVideoModal();
+            }
+        });
+    }
+});
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeVideoModal();
+    }
+});
+
+
+let viewCounts = {};
+let userViewHistory = [];
+
+function incrementViewCount(videoId) {
+    if (!userViewHistory.includes(videoId)) {
+        viewCounts[videoId] = (viewCounts[videoId] || 0) + 1;
+        userViewHistory.push(videoId);
+        updateViewCountUI(videoId, viewCounts[videoId]);
+        
+        const viewElement = document.querySelector(`[data-video-id="${videoId}"] .view-count`);
+        if (viewElement) {
+            viewElement.style.transform = 'scale(1.1)';
+            viewElement.style.color = '#10B981';
+            setTimeout(() => {
+                viewElement.style.transform = 'scale(1)';
+                viewElement.style.color = '';
+            }, 500);
+        }
+    }
+}
+
+function updateViewCountUI(videoId, viewCount) {
+    const viewElement = document.querySelector(`[data-video-id="${videoId}"] .view-count`);
+    if (viewElement) {
+        const baseViews = videosData.find(v => v.id === videoId)?.views || "0";
+        const numericBase = parseFloat(baseViews.replace('K', '')) * (baseViews.includes('K') ? 1000 : 1);
+        const totalViews = numericBase + viewCount;
+        viewElement.textContent = `👁️ ${formatViewCount(totalViews)}`;
+    }
+}
+
+function formatViewCount(count) {
+    if (count >= 1000000) {
+        return (count / 1000000).toFixed(1) + 'M';
+    } else if (count >= 1000) {
+        return (count / 1000).toFixed(1) + 'K';
+    }
+    return count.toString();
+}
+
+//reacciones//
+let videoReactions = {};
+let userReactions = {};
+
 function toggleReaction(videoId, reactionType) {
-    // Inicializar datos si no existen
     if (!videoReactions[videoId]) {
         videoReactions[videoId] = { like: 0, love: 0, wow: 0 };
     }
@@ -611,12 +675,10 @@ function toggleReaction(videoId, reactionType) {
     let reactions = videoReactions[videoId];
     let userVideoReactions = userReactions[videoId];
     
-    // Si el usuario ya reaccionó a este tipo, quitarla
     if (userVideoReactions[reactionType]) {
         reactions[reactionType] = Math.max(0, reactions[reactionType] - 1);
         delete userVideoReactions[reactionType];
     } else {
-        // Quitar cualquier reacción anterior del usuario
         Object.keys(userVideoReactions).forEach(type => {
             if (userVideoReactions[type]) {
                 reactions[type] = Math.max(0, reactions[type] - 1);
@@ -624,18 +686,12 @@ function toggleReaction(videoId, reactionType) {
             }
         });
         
-        // Agregar nueva reacción
         reactions[reactionType] = (reactions[reactionType] || 0) + 1;
         userVideoReactions[reactionType] = true;
     }
     
-    // Guardar en localStorage
-    saveReactionsToStorage();
-    
-    // Actualizar UI inmediatamente
     updateReactionUI(videoId, reactions, userVideoReactions);
     
-    // Animación del botón
     const button = document.querySelector(`[data-video="${videoId}"][data-type="${reactionType}"]`);
     if (button) {
         button.style.transform = 'scale(1.2)';
@@ -656,7 +712,6 @@ function updateReactionUI(videoId, reactions, userVideoReactions) {
                 countSpan.textContent = reactions[type];
             }
             
-            // Aplicar estilos según si el usuario reaccionó
             if (userVideoReactions[type]) {
                 button.classList.remove('glass-effect');
                 if (type === 'like') {
@@ -673,6 +728,8 @@ function updateReactionUI(videoId, reactions, userVideoReactions) {
         }
     });
 }
+
+let bookmarkedVideos = [];
 
 function toggleBookmark(videoId) {
     const button = document.querySelector(`[data-video="${videoId}"].bookmark-btn`);
@@ -693,10 +750,6 @@ function toggleBookmark(videoId) {
         }
     }
     
-    // Guardar en localStorage
-    saveReactionsToStorage();
-    
-    // Animación del botón
     if (button) {
         button.style.transform = 'scale(1.2)';
         setTimeout(() => {
@@ -705,6 +758,7 @@ function toggleBookmark(videoId) {
     }
 }
 
+
 // Cargar datos guardados para videos específicos
 function loadSavedDataForVideos(videoIds) {
     videoIds.forEach(videoId => {
@@ -712,7 +766,11 @@ function loadSavedDataForVideos(videoIds) {
         const userVideoReactions = userReactions[videoId] || {};
         updateReactionUI(videoId, reactions, userVideoReactions);
         
-        // Cargar bookmarks
+        const viewCount = viewCounts[videoId] || 0;
+        if (viewCount > 0) {
+            updateViewCountUI(videoId, viewCount);
+        }
+        
         if (bookmarkedVideos.includes(videoId)) {
             const button = document.querySelector(`[data-video="${videoId}"].bookmark-btn`);
             if (button) {
@@ -724,33 +782,16 @@ function loadSavedDataForVideos(videoIds) {
     });
 }
 
-// Event listeners para modal
+function loadSavedData() {
+    const videoIds = videosData.map(video => video.id);
+    loadSavedDataForVideos(videoIds);
+}
+
 document.addEventListener('DOMContentLoaded', function() {
-    // Cargar reacciones guardadas al iniciar
-    loadReactionsFromStorage();
-    
-    // Renderizar videos
     renderVideos();
-    
-    // Event listener para cerrar modal con click fuera
-    const videoModal = document.getElementById('video-modal');
-    if (videoModal) {
-        videoModal.addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeVideoModal();
-            }
-        });
-    }
+    loadSavedData();
 });
 
-// Cerrar modal con tecla Escape
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-        closeVideoModal();
-    }
-});
-
-// Funciones auxiliares
 function addVideo(videoData) {
     videosData.push(videoData);
     renderVideos();
@@ -764,10 +805,11 @@ function getVideoById(id) {
     return videosData.find(video => video.id === id);
 }
 
-// Manejar scroll al cargar página
 document.addEventListener('DOMContentLoaded', function() {
+    // Revisa si la URL tiene el fragmento '#scroll'
     if (window.location.hash === '#scroll') {
         const videosPage = document.getElementById('videos-page');
+
         videosPage.classList.remove('hidden');
         
         setTimeout(() => {
@@ -778,3 +820,4 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 50); 
     }
 });
+

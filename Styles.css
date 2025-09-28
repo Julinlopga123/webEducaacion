@@ -15,17 +15,7 @@
     50% { background-position: 100% 50%; }
     100% { background-position: 0% 50%; }
 }
-.floating-delay-0 {
-    animation-delay: 0s;
-}
 
-.floating-delay-2 {
-    animation-delay: 2s;
-}
-
-.floating-delay-4 {
-    animation-delay: 4s;
-}
 
 .gradient-text {
     background: linear-gradient(135deg, #7600f4f4 0%, #d900ff 100%);
